@@ -246,6 +246,7 @@ footer{background:var(--ink);padding:5rem 3rem 2.5rem;}
   div[style*="grid-template-columns:1fr 1fr;gap:1.5rem"]{grid-template-columns:1fr!important;}
 }
 </style>
+<script>/* tema festivo: Navidad 1-30 dic, Año Nuevo 31 dic-6 ene; fuera de fechas no hace nada */(function(){try{var d=new Date(),m=d.getMonth(),n=d.getDate(),q=location.search,t='';if(/[?&]navidad=0/.test(q))return;if(/[?&]navidad=ny/.test(q))t='ny';else if(/[?&]navidad=1/.test(q))t='xmas';else if(m==11&&n<=30)t='xmas';else if((m==11&&n==31)||(m==0&&n<=6))t='ny';if(!t)return;var r=document.documentElement,o=0;try{o=localStorage.getItem('aya-xmas')=='off'}catch(e){}r.classList.add('xm-on','xm-'+t);if(o)r.classList.add('xm-off');var l=document.createElement('link');l.rel='stylesheet';l.href='/navidad/tema.css';document.head.appendChild(l);addEventListener('DOMContentLoaded',function(){var s=document.createElement('script');s.src='/navidad/tema.js';document.body.appendChild(s)})}catch(e){}})();</script>
 </head><body>
 <div class="topbar">
   <a href="tel:6221119686">622&nbsp;111&nbsp;9686</a><span class="s">&middot;</span>
