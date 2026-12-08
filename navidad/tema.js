@@ -46,7 +46,7 @@
   /* ---- logo festivo: solo mientras dure el tema; el logo normal queda intacto en la página ---- */
   const nbImg = $('.nb img');
   const FEST = (NY ? '/navidad/logo-ano-nuevo.jpg' : '/navidad/logo-navidad.jpg');
-  const logos = nbImg ? [...document.querySelectorAll('img')].filter(i => i.getAttribute('src') === nbImg.getAttribute('src')) : [];
+  const logos = nbImg ? [...document.querySelectorAll('img')].filter(i => i.getAttribute('src') === nbImg.getAttribute('src') && !i.closest('#modal')) : [];
   logos.forEach(i => { i.dataset.orig = i.getAttribute('src'); });
   const setLogo = (on) => logos.forEach(i => { if (on) { i.src = FEST; i.classList.add('xm-logo'); if(i.closest('#nav'))i.classList.add('xm-logo-nav'); } else { i.src = i.dataset.orig; i.classList.remove('xm-logo','xm-logo-nav'); } });
   setLogo(!off);
