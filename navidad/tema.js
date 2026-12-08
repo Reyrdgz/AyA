@@ -57,8 +57,8 @@
     hero.appendChild(mk('div', 'xm xm-glow'));
     const fh = Math.min(1, Math.max(.45, (hero.offsetHeight - 30) / 280));
     const bb = mk('div', 'xm xm-baubles');
-    [[70, 70, 34, (NY ? '#ffd166' : '#ff5468'), (NY ? '#b8841f' : '#9c1224'), 5.2, '-.4s'], [190, 150, 44, '#ffe08a', '#c58d12', 6.4, '-1.6s'], [315, 96, 36, '#7db8ff', '#1a4fb0', 5.8, '-.9s'],
-     [430, 190, 50, (NY ? '#ffd166' : '#ff5468'), (NY ? '#b8841f' : '#9c1224'), 7.0, '-2.4s'], [560, 120, 38, '#e9f2ff', '#8aa3c4', 6.0, '-3.1s'], [680, 62, 30, '#ffe08a', '#c58d12', 5.0, '-1.1s']
+    [[70, 34, 26, (NY ? '#ffd166' : '#ff5468'), (NY ? '#b8841f' : '#9c1224'), 5.2, '-.4s'], [190, 64, 30, '#ffe08a', '#c58d12', 6.4, '-1.6s'], [315, 40, 26, '#7db8ff', '#1a4fb0', 5.8, '-.9s'],
+     [430, 78, 32, (NY ? '#ffd166' : '#ff5468'), (NY ? '#b8841f' : '#9c1224'), 7.0, '-2.4s'], [560, 50, 26, '#e9f2ff', '#8aa3c4', 6.0, '-3.1s'], [680, 30, 22, '#ffe08a', '#c58d12', 5.0, '-1.1s']
     ].forEach(([r, len, s, c1, c2, dur, dl]) => {
       const b = mk('div', 'xm-bb'); b.style.cssText = `right:${r}px;--len:${Math.round(len * fh)}px;--s:${Math.round(s * Math.max(.7, fh))}px;--c1:${c1};--c2:${c2};--dur:${dur}s;--dl:${dl}`;
       bb.appendChild(b);
