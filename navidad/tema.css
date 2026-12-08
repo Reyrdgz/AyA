@@ -1,0 +1,97 @@
+/* Tema festivo · Asesoría y Análisis */
+/* ===== TEMA NAVIDEÑO · Asesoría y Análisis ===== */
+:root{--xm-red:#d62839;--xm-red2:#8e1b2c;--xm-gold:#ffd166;--xm-green:#3ddc97}
+.xm-off .xm{display:none!important}
+
+/* nieve */
+.xm-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9990}
+
+/* luces colgando del menú */
+#nav{overflow:visible}
+.xm-lights{position:absolute;left:0;right:0;top:100%;height:56px;pointer-events:none;z-index:499;overflow:hidden}
+.xm-lights svg{display:block;width:100%;height:100%}
+.xm-wire{fill:none;stroke:rgba(10,20,40,.75);stroke-width:1.6}
+.xm-b{animation:xm-tw 2.4s ease-in-out infinite;animation-delay:var(--d)}
+.xm-b ellipse{filter:drop-shadow(0 0 5px var(--c))}
+@keyframes xm-tw{0%,100%{opacity:1}50%{opacity:.38}}
+
+/* franja superior */
+.topbar .xm-top{display:inline-block;margin-right:.9rem;padding:.12rem .7rem;border-radius:99px;font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#2a1500;background:linear-gradient(90deg,#ffd166,#ffb347);font-weight:600}
+
+/* logo festivo */
+img.xm-logo{border-radius:10px;object-fit:cover;box-shadow:0 2px 12px rgba(11,61,145,.3)}
+
+/* resplandor cálido en el hero */
+.xm-glow{position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(600px 420px at 0% 100%,rgba(255,190,90,.16),transparent 65%),radial-gradient(520px 380px at 100% 0%,rgba(214,40,57,.18),transparent 65%)}
+
+/* esferas colgantes */
+.xm-baubles{position:absolute;right:0;top:0;width:760px;height:260px;z-index:3;pointer-events:none}
+.xm-bb{position:absolute;top:0;width:2px;height:var(--len);background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.25));transform-origin:50% 0;
+  animation:xm-sw var(--dur) ease-in-out infinite alternate;animation-delay:var(--dl)}
+.xm-bb::before{content:"";position:absolute;left:-4px;bottom:calc(var(--s) - 2px);width:10px;height:7px;border-radius:2px;background:linear-gradient(#e8c25a,#b8902f)}
+.xm-bb::after{content:"";position:absolute;left:calc(1px - var(--s)/2);top:100%;width:var(--s);height:var(--s);border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#fff 0 7%,var(--c1) 8% 55%,var(--c2) 100%);box-shadow:0 12px 26px -8px var(--c2),inset -6px -8px 14px rgba(0,0,0,.28)}
+@keyframes xm-sw{from{rotate:-6deg}to{rotate:6deg}}
+@media (max-width:1180px){.xm-baubles{width:420px}}
+
+/* saludo */
+.xm-greet{display:inline-flex;align-items:center;gap:.7rem;margin-bottom:1.4rem;padding:.5rem 1rem .5rem .7rem;border-radius:99px;
+  border:1px solid rgba(255,209,102,.4);background:linear-gradient(90deg,rgba(214,40,57,.28),rgba(255,209,102,.14));
+  font:500 .64rem/1 "IBM Plex Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:#ffe3a3;opacity:0;animation:xm-rise 1s cubic-bezier(.16,1,.3,1) .5s both}
+.xm-greet svg{width:18px;height:18px;animation:xm-spin 8s linear infinite}
+@keyframes xm-rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes xm-spin{to{transform:rotate(360deg)}}
+
+/* cinta roja */
+.xm-marq{background:linear-gradient(90deg,#7a1424,#c1272d 50%,#7a1424)!important}
+
+/* guirnalda de las tarjetas */
+.xm-garland{position:absolute;pointer-events:none;z-index:6}
+.xm-garland svg{display:block;overflow:visible;filter:drop-shadow(0 5px 4px rgba(5,17,31,.35))}
+.xm-rope{fill:none;stroke:#0e4a29;stroke-width:10;stroke-linecap:round}
+.xm-needles{fill:none;stroke:#34a85c;stroke-width:7;stroke-dasharray:1.5 2.2}
+.xm-gl{fill:none;stroke:rgba(255,255,255,.22);stroke-width:1.6;transform:translateY(-2.5px)}
+
+/* botón del tema */
+.xm-toggle{position:fixed;left:18px;bottom:18px;z-index:9996;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:99px;cursor:pointer;
+  border:1px solid rgba(255,209,102,.45);background:rgba(5,17,31,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#ffe3a3;
+  font:500 .62rem/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;transition:transform .35s var(--aya-spring,ease)}
+.xm-toggle:hover{transform:translateY(-3px)}.xm-toggle:active{transform:scale(.96)}
+.xm-toggle svg{width:14px;height:14px}
+
+@media (prefers-reduced-motion:reduce){.xm-b,.xm-bb,.xm-greet svg{animation:none!important}.xm-snow{display:none}.xm-greet{opacity:1;animation:none}}
+
+
+html.xm-xmas{--xmov:linear-gradient(90deg,rgba(255,255,255,.66),rgba(255,255,255,.2) 45%,rgba(255,255,255,.2));--xmpos:center 45%;--xmink:#0a1a33;--xmpill:rgba(255,255,255,.82);--xmpb:rgba(11,61,145,.15);--xmline:#1056cc;--xmsub:#0b3d91}
+html.xm-ny{--xmov:linear-gradient(90deg,rgba(5,17,31,.6),rgba(5,17,31,.15) 50%,rgba(5,17,31,.15));--xmpos:center 28%;--xmink:#fff;--xmpill:rgba(5,17,31,.68);--xmpb:rgba(255,255,255,.22);--xmline:#ffd166;--xmsub:#cfe3ff}
+html.xm-on:not(.xm-off) #nav,html.xm-on:not(.xm-off) #nav.sc{background-color:#fff!important;background-image:var(--xmov),var(--xmbanner)!important;background-size:cover!important;background-position:center,var(--xmpos)!important;border-bottom-color:var(--xmline)!important;backdrop-filter:none!important}
+html.xm-on:not(.xm-off) #nav .nb-name{color:var(--xmink)}html.xm-ny:not(.xm-off) #nav .nb-name{text-shadow:0 1px 8px rgba(0,0,0,.6)}
+html.xm-on:not(.xm-off) #nav .nb-sub{color:var(--xmsub);font-weight:500}
+html.xm-xmas:not(.xm-off) #nav .nb-sub{text-shadow:0 0 6px #fff}html.xm-ny:not(.xm-off) #nav .nb-sub{text-shadow:0 1px 6px rgba(0,0,0,.7)}
+html.xm-on:not(.xm-off) #nav .nm>li>a{position:relative;isolation:isolate;color:var(--xmink)}
+html.xm-on:not(.xm-off) #nav .nm>li>a::before{content:"";position:absolute;inset:23px 3px;z-index:-1;border-radius:.45rem;background:var(--xmpill);border:1px solid var(--xmpb);backdrop-filter:blur(6px)}
+html.xm-xmas:not(.xm-off) #nav .nm>li>a:hover,html.xm-xmas:not(.xm-off) #nav .nm>li>a.active{color:#0b3d91}
+html.xm-ny:not(.xm-off) #nav .nm>li>a:hover,html.xm-ny:not(.xm-off) #nav .nm>li>a.active{color:#ffd166}
+html.xm-on:not(.xm-off) #nav .nm>li>a.nc-btn{background:#1056cc;color:#fff!important;border:1px solid rgba(255,255,255,.55);box-shadow:0 6px 18px -6px rgba(5,17,31,.6);text-shadow:0 1px 2px rgba(0,0,0,.35)}
+html.xm-on:not(.xm-off) #nav .nm>li>a.nc-btn::before{display:none}
+html.xm-on:not(.xm-off) .hamburger{border-radius:.5rem;background:var(--xmpill)}
+html.xm-xmas:not(.xm-off) .hamburger span{background:#0b3d91}html.xm-ny:not(.xm-off) .hamburger span{background:#fff}
+html.xm-on:not(.xm-off) #nav .nb img.xm-logo-nav{height:68px;width:auto;border-radius:0;object-fit:contain;
+-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%,#000 80%,transparent 100%),linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%);-webkit-mask-composite:source-in;
+mask-image:linear-gradient(90deg,transparent 0,#000 20%,#000 80%,transparent 100%),linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask-composite:intersect}
+@media(max-width:768px){html.xm-on:not(.xm-off) #nav .nb img.xm-logo-nav{height:50px}}
+
+html.xm-xmas{--xmbanner:url(/navidad/banner-navidad.jpg)}html.xm-ny{--xmbanner:url(/navidad/banner-ano-nuevo.jpg)}
+html.xm-ny .xm-snow{display:none}
+.xm-fw{position:absolute;inset:0;z-index:2;pointer-events:none}
+.xm-conf{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9990}
+html.xm-ny .xm-greet{background:linear-gradient(90deg,rgba(77,159,255,.3),rgba(255,209,102,.18))}
+html.xm-ny .xm-glow{background:radial-gradient(600px 420px at 0% 100%,rgba(255,209,102,.16),transparent 65%),radial-gradient(520px 380px at 100% 0%,rgba(77,159,255,.24),transparent 65%)}
+html.xm-ny .xm-marq{background:linear-gradient(90deg,#071b3a,#12408f 50%,#071b3a)!important}
+html.xm-ny .xm-rope{stroke:#6e5010}html.xm-ny .xm-needles{stroke:#f4c752}html.xm-ny .xm-berry{fill:#fff4cf}
+html.xm-ny .bw1{fill:#f2c14e}html.xm-ny .bw2{fill:#c9972a}html.xm-ny .bw3{fill:#8fa3c2}html.xm-ny .bw4{fill:#b9c7dd}html.xm-ny .bwk{fill:#fff3c4}
+img.xm-logo-nav{box-shadow:none!important;border-radius:0!important}
+.xm-greet{position:relative;z-index:5}
+@media (max-width:768px){.xm-baubles{transform:scale(.62);transform-origin:top right;opacity:.85}.xm-greet{font-size:.56rem;letter-spacing:.12em;padding:.45rem .8rem .45rem .6rem;max-width:calc(100% - 24px)}}
