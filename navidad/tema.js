@@ -140,18 +140,6 @@
   size(); addEventListener('resize', size);
   if (!reduce) requestAnimationFrame(loop);
 
-  /* ---- interruptor ---- */
-  const tg = mk('button', 'xm xm-toggle', `${STAR}<span>${NY ? 'Tema Año Nuevo' : 'Tema navideño'}</span>`);
-  tg.type = 'button'; tg.setAttribute('aria-pressed', String(!off));
-  tg.style.display = 'flex';
-  tg.addEventListener('click', () => {
-    const on = root.classList.toggle('xm-off');
-    setLogo(!on);
-    tg.setAttribute('aria-pressed', String(!on));
-    try { localStorage.setItem('aya-xmas', on ? 'off' : 'on'); } catch (e) {}
-  });
-  document.body.appendChild(tg);
-  tg.classList.remove('xm'); // el botón siempre visible
 })();
 
 (function(){
